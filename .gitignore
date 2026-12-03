@@ -1,0 +1,9 @@
+.terraform/
+*.tfstate*
+*.tfvars
+!terraform/envs/dev/dev.tfvars
+!terraform/envs/prod/prod.tfvars
+.validation-vpc/
+
+*.tfplan
+*-plan.txt

@@ -1,0 +1,24 @@
+region                                 = "ap-south-1"
+name                                   = "himali-dev"
+vpc_cidr                               = "10.20.0.0/16"
+public_subnet_cidrs                    = ["10.20.0.0/24", "10.20.1.0/24"]
+private_subnet_cidrs                   = ["10.20.10.0/24", "10.20.11.0/24"]
+nat_gateway_count                      = 1
+instance_class                         = "db.t4g.micro"
+backup_retention_period                = 7
+rds_multi_az                           = false
+enable_postgresql_logs                 = true
+log_retention_in_days                  = 7
+alarm_email                            = "replace-with-your-email@example.com"
+alb_5xx_threshold                      = 5
+unhealthy_host_threshold               = 1
+ecs_cpu_threshold                      = 80
+ecs_memory_threshold                   = 80
+rds_cpu_threshold                      = 80
+rds_free_storage_threshold_bytes       = 2147483648
+max_database_connections               = 100
+database_connections_threshold_percent = 80
+backend_error_threshold                = 5
+tags = {
+  Owner = "dev"
+}
